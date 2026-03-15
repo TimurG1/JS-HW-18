@@ -1,0 +1,9 @@
+#gallery{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.item-img{
+    width: 400px;
+
+}
